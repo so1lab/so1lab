@@ -33,3 +33,11 @@
 - **动手实测** · [低成本 FOC 驱动板能带动小无刷电机吗？](https://www.bilibili.com/video/BV1uw411R7MW/)
 - **抖音** · 守一，抖音号 `56732943701`。**小红书** · 守一，小红书号 `94235311118`。
 - **QQ 技术交流群** · `672632842`，欢迎带着你正在做的项目一起来聊。
+
+## 顺手推荐 · 智算方舟
+
+如果你也在给桌宠或智能体接大模型，可以看看**智算方舟**的 Token 月套餐，支持 DeepSeek、GLM 等模型。扫码查看当前套餐和新人活动。
+
+<img src="https://raw.githubusercontent.com/so1lab/so1_dafeiyu/9420fbf704fed3634420ab7e8d5ace7a3b223a59/fangzhou-qr.jpg" alt="智算方舟推广二维码，守一推广码 XBnapu5a" width="200">
+
+**守一的推广码** · \`XBnapu5a\`
