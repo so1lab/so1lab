@@ -40,4 +40,4 @@
 
 <img src="https://raw.githubusercontent.com/so1lab/so1_dafeiyu/9420fbf704fed3634420ab7e8d5ace7a3b223a59/fangzhou-qr.jpg" alt="智算方舟推广二维码，守一推广码 XBnapu5a" width="200">
 
-**守一的推广码** · \`XBnapu5a\`
+**守一的推广码** · `XBnapu5a`
